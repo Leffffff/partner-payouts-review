@@ -11,3 +11,6 @@ htmlcov/
 .vscode/
 *.egg-info/
 .DS_Store
+*.db
+*.db-wal
+*.db-shm
